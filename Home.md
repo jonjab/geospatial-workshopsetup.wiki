@@ -6,3 +6,7 @@ Welcome to the geospatial-workshopsetup wiki!
 * Jose's first Ratlas day
 * set goals to end this install side quest
 ** 3-4 PRs
+* Julien's advice:
+** yes, we should be working in forks
+** 1 issue 
+* Maintainer onboarding poll deadline 4/5(?): 
