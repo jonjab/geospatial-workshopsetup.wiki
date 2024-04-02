@@ -16,6 +16,6 @@ Welcome to the geospatial-workshopsetup wiki!
      * **
      * **
 * Julien's advice:
-** yes, we should be working in forks
-** 1 issue 
+  * yes, we should be working in forks
+  * 1 issue 
 * Maintainer onboarding poll deadline 4/5(?): https://carpentries.org/blog/2024/03/maintainer-onboarding-2024/
