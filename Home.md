@@ -4,8 +4,17 @@ Welcome to the geospatial-workshopsetup wiki!
 ## 4/2
 * Jon synced our fork from the canonical
 * Jose's first Ratlas day
-* set goals to end this install side quest
+* workflow review:
+** fork this
+** solve one of the PRs below
+** PR to here
+** we review as group
+** articulate the solved ticket in a single PR issue to the canonical.
+* goals to end this install side quest
 ** 3-4 PRs
+***
+***
+***
 * Julien's advice:
 ** yes, we should be working in forks
 ** 1 issue 
